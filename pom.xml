@@ -21,6 +21,8 @@
     <junit.version>5.11.4</junit.version>
     <mockito.version>5.15.2</mockito.version>
     <jacoco.version>0.8.11</jacoco.version>
+    <poi.version>5.4.1</poi.version>
+    <pdfbox.version>2.0.31</pdfbox.version>
   </properties>
 
   <dependencies>
@@ -73,6 +75,20 @@
       <groupId>org.glassfish.expressly</groupId>
       <artifactId>expressly</artifactId>
       <version>5.0.0</version>
+    </dependency>
+
+    <!-- Apache POI: exportación a Excel (.xlsx) -->
+    <dependency>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi-ooxml</artifactId>
+      <version>${poi.version}</version>
+    </dependency>
+
+    <!-- Apache PDFBox 2.x: exportación a PDF -->
+    <dependency>
+      <groupId>org.apache.pdfbox</groupId>
+      <artifactId>pdfbox</artifactId>
+      <version>${pdfbox.version}</version>
     </dependency>
 
     <!-- JUnit 5 para pruebas -->
