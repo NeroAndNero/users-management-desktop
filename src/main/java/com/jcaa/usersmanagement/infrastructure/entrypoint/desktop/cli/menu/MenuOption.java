@@ -19,6 +19,7 @@ public enum MenuOption {
   CREATE_PROJECT(9, "Create project"),
   UPDATE_PROJECT(10, "Update project"),
   DELETE_PROJECT(11, "Delete project"),
+  REPORTS_CEA(12, "CEA reports (query, export, notify)"),
   EXIT(0, "Exit");
 
   private final int number;

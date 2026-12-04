@@ -26,6 +26,7 @@ public final class UserManagementCli {
   private final UserController userController;
   private final ProjectController projectController;
   private final ConsoleIO console;
+  private final OperationHandler reportsHandler;
 
   public void start() {
     console.println(BANNER);
@@ -78,7 +79,8 @@ public final class UserManagementCli {
         Map.entry(MenuOption.FIND_PROJECT, new FindProjectByIdHandler(projectController, console, projectPrinter)),
         Map.entry(MenuOption.CREATE_PROJECT, new CreateProjectHandler(projectController, console, projectPrinter)),
         Map.entry(MenuOption.UPDATE_PROJECT, new UpdateProjectHandler(projectController, console, projectPrinter)),
-        Map.entry(MenuOption.DELETE_PROJECT, new DeleteProjectHandler(projectController, console)));
+        Map.entry(MenuOption.DELETE_PROJECT, new DeleteProjectHandler(projectController, console)),
+        Map.entry(MenuOption.REPORTS_CEA, reportsHandler));
   }
 
   private void printMenu() {
