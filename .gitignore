@@ -41,3 +41,7 @@ build/
 *.log
 
 cea.sh
+
+reportes/
+*.env
+cea-env.sh
